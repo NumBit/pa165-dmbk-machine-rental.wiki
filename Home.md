@@ -19,6 +19,6 @@ _**[IntelliJ IDEA](https://www.jetbrains.com/idea/)**_ is able to import Maven p
 We also use _**[Lombok](https://projectlombok.org/)**_ library for code reduction and better maintenance. For example _**@Data**_ annotation over class will generate getters, setters, toString, equals, hashCode and constructors methods.
 
 # Use Case diagram
-
+![Use Case Diagram](https://i.imgur.com/j9capCy.png)
 # Class diagram
 ![Class Diagram](https://i.imgur.com/bP5QBUo.png)
