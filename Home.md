@@ -1,13 +1,13 @@
-# Zadanie
-Vytvořte systém, který bude evidovat vypůjčené stroje zákazníkům. Tento systém by měl umožnit uživateli zadávat záznamy o vypůjčených strojích, dále informace o poslední revizi stroje a informace o zákaznicích, kteří si stroj vypůjčili. V každé výpůjčce musí být evidován datum vypůjčení, stroj, který byl vypůjčen, jeho doba vypůjčení a zákazník, který si konkrétní stroj půjčil. Kromě základních informací o entitě Zákazníci, bude obsahovat enum informující, zda se jedná o právnickou či fyzickou osobu, v entitách Revize a Výpůjčka musí být datum.
+# Assignment
+Create a system that will register borrowed machines to customers. This system should allow the user to enter records of borrowed machines, as well as information about the latest revision of the machine and information about the customers who borrowed the machine. Each loan must include the date of the loan, the machine that was borrowed, its loan period, and the customer who borrowed the particular machine. In addition to basic information about the Customers entity, it will include an enum informing whether it is a legal entity or a natural person, and the Revision and Loan entities must have a date.
 
-# Členovia tímu
+# Team Members
 * Peter Baltazarovič
 * Norbert Dopjera
 * Lukáš Krekáň
 * Márius Molčány
 
-# Projekt
+# Project
 This project is developed with following tools:  
 _**[Java 11](https://openjdk.java.net/projects/jdk/11/)**_  - as project language.  
 _**[Maven](https://maven.apache.org/)**_  - for project management and build automation.  
