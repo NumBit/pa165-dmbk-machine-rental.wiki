@@ -17,3 +17,8 @@ To build the project you can use Maven from command line with command _mvn clean
 _**[IntelliJ IDEA](https://www.jetbrains.com/idea/)**_ is able to import Maven projects and supports Spring Boot. Inside run/debug configurations add new Spring Boot configuration and specify _**cz.muni.fi.pa165.dmbk.machinerental.ApplicationLauncher**_ as the Main class. Project can be then build and run from this IDE.
 
 We also use _**[Lombok](https://projectlombok.org/)**_ library for code reduction and better maintenance. For example _**@Data**_ annotation over class will generate getters, setters, toString, equals, hashCode and constructors methods.
+
+# Use Case diagram
+
+# Class diagram
+
