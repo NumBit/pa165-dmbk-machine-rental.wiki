@@ -21,4 +21,4 @@ We also use _**[Lombok](https://projectlombok.org/)**_ library for code reductio
 # Use Case diagram
 
 # Class diagram
-
+![Class Diagram](https://imgur.com/bP5QBUo)
