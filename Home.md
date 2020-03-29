@@ -13,8 +13,8 @@ _**[Java 11](https://openjdk.java.net/projects/jdk/11/)**_  - as project languag
 _**[Maven](https://maven.apache.org/)**_  - for project management and build automation.  
 _**[Spring Boot](https://spring.io/projects/spring-boot)**_ - as application framework.  
 
-To build the project you can use Maven from command line with command _mvn clean install_. When project build is finished you can find _mr-launcher.jar_ file under build (or target) folder, containing all needed dependencies thanks to used _**[Spring Boot Maven plugin](https://docs.spring.io/spring-boot/docs/current/reference/html/build-tool-plugins.html)**_.  
-_**[IntelliJ IDEA](https://www.jetbrains.com/idea/)**_ is able to import Maven projects and supports Spring Boot. Inside run/debug configurations add new Spring Boot configuration and specify _**cz.muni.fi.pa165.dmbk.machinerental.ApplicationLauncher**_ as the Main class. Project can be then build and run from this IDE.
+To build and test the project you can use Maven from command line with command _mvn clean install_. When project build is finished you can find _mr-launcher.jar_ file under build (or target) folder, containing all needed dependencies thanks to used _**[Spring Boot Maven plugin](https://docs.spring.io/spring-boot/docs/current/reference/html/build-tool-plugins.html)**_.  
+_**[IntelliJ IDEA](https://www.jetbrains.com/idea/)**_ is able to import Maven projects and supports Spring Boot. Inside run/debug configurations add new Spring Boot configuration and specify _**cz.muni.fi.pa165.dmbk.machinerental.ApplicationLauncher**_ as the Main class. Project can be then build, tested and run from this IDE.
 
 We also use _**[Lombok](https://projectlombok.org/)**_ library for code reduction and better maintenance. For example _**@Data**_ annotation over class will generate getters, setters, toString, equals, hashCode and constructors methods.
 
