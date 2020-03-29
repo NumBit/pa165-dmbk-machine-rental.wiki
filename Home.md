@@ -18,6 +18,8 @@ _**[IntelliJ IDEA](https://www.jetbrains.com/idea/)**_ is able to import Maven p
 
 We also use _**[Lombok](https://projectlombok.org/)**_ library for code reduction and better maintenance. For example _**@Data**_ annotation over class will generate getters, setters, toString, equals, hashCode and constructors methods.
 
+Built application also provides web interface for in-memory database. You can acces it at [http://localhost:8080/h2-console](http://localhost:8080/h2-console). This is only used for development to check that database mappings are creating correctly and will be removed for production.
+
 # Use Case diagram
 ![Use Case Diagram](https://i.imgur.com/j9capCy.png)
 # Class diagram
